@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins",sans-serif;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url(backgrounp3.jpg) no-repeat;
+  background-size: cover;
+  background-position: center;
+
+
+}
+.login {
+  width: 420px;
+  background: transparent;
+  border: 2px solid rgba(45, 117, 184, 0.2);
+  color: #169ec0;
+  border-radius: 12px;
+  padding: 30px 40px;
+  backdrop-filter: blur(20px);
+}
+.login h1 {
+  font-size: 36px;
+  text-align: center;
+}
+.login .input-box {
+  width: 100%;
+  height: 50px;
+  position: relative;
+ 
+  margin: 30px 0;
+
+
+}
+.input-box input{
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+border: 2px solid rgba(47, 103, 187, 0.2);
+border-radius: 40px;
+font-size: 16px;
+color: #fff;
+padding: 20px 45px 20px 20px;
+}
+.input-box input::placeholder {
+  color: #42a2e1;
+
+}
+.input-box i {
+  position: absolute;
+  right: 20px;
+  top: 30%;
+  transform: translate(-50%);
+  font-size: 20px;
+}
+.login .remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14.5px;
+  margin: -15px 0 15px;
+
+}
+.remember-forgot label input{
+  accent-color: #4fb9d6;
+  margin-right: 3px;
+
+}
+.remember-forgot a {
+  color: #53cfe8;
+  text-decoration: none;
+}
+.remember-forgot a:hover {
+  text-decoration: underline;
+}
+.login .btn{
+  width: 100%;
+  height: 45px;
+background: #fff;
+border: none;
+outline: none;
+border-radius: 40px;
+box-sizing: 0 0 10px rgba(49, 196, 222, 0.1);
+cursor: pointer;
+font-size: 16px;
+color: #4aa5eb;
+font-weight: 600;}
+
+.login .register-link {
+  font-size: 14.5px;
+  text-align: center;
+  margin: 20px 0 15px;
+
+}
+.register-link p a {
+  color: #43a9e8;
+  text-decoration: none;
+  font-weight: 600;
+
+}
+.register-link p a:hover {
+  text-decoration: underline;
+}
